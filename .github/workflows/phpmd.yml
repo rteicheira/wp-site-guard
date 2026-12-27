@@ -60,7 +60,7 @@ jobs:
             --reportfile-sarif .github/workflows/phpmd-results.sarif
 
       - name: Upload analysis results to GitHub
-        uses: github/codeql-action/upload-sarif@v4
+        uses: github/codeql-action/upload-sarif@v7
         with:
           sarif_file: .github/workflows/phpmd-results.sarif
           wait-for-processing: true
