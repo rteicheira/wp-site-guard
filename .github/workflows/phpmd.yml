@@ -38,20 +38,21 @@ jobs:
 
     steps:
       - name: Checkout code
+        # v6.0.3 or later is required: this repo uses SHA-256 commit IDs
         uses: actions/checkout@v7
 
       - name: Setup PHP
         uses: shivammathur/setup-php@aa1fe473f9c687b6fb896056d771232c0bc41161
         with:
           coverage: none
-          tools: phpmd
+          tools: phpmd:3.0.0
 
       - name: Run PHPMD
         continue-on-error: true
         run: |
           # 1. Ensure the target directory exists for the report file
           mkdir -p .github/workflows
-          
+
           # 2. Scan the current root directory (.) and exclude the .github folder
           phpmd analyze . \
             --format sarif \
@@ -60,7 +61,7 @@ jobs:
             --reportfile-sarif .github/workflows/phpmd-results.sarif
 
       - name: Upload analysis results to GitHub
-        uses: github/codeql-action/upload-sarif@v7
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: .github/workflows/phpmd-results.sarif
           wait-for-processing: true
