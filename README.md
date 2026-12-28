@@ -1,9 +1,9 @@
-# Site Guard
+# Site Guard — WordPress spam protection
 
 >[!IMPORTANT]
 > **This is not currently published to the official WordPress theme repository.** If you find it there, it wasn't published by me.
 
-[![CodeQL](https://github.com/rteicheira/wp-site-guard/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/rteicheira/wp-site-guard/actions/workflows/github-code-scanning/codeql) [![PHPMD](https://github.com/rteicheira/wp-site-guard/actions/workflows/phpmd.yml/badge.svg)](https://github.com/rteicheira/wp-site-guard/actions/workflows/phpmd.yml)
+[![CodeQL](https://github.com/rteicheira/wp-site-guard/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/rteicheira/wp-site-guard/actions/workflows/github-code-scanning/codeql) [![PHPMD](https://github.com/rteicheira/wp-site-guard/actions/workflows/phpmd.yml/badge.svg)](https://github.com/rteicheira/wp-site-guard/actions/workflows/phpmd.yml) ![Static Badge](https://img.shields.io/badge/License-GPL_v3-lightgrey)
 
 Hardening and spam protection for a classic WordPress theme. Drop the folder into a theme, add two lines to `functions.php`, and it covers XML-RPC, pingbacks, usernames, security headers, and spam protection for every public form. No plugin, no settings to fill in before it works.
 
@@ -151,3 +151,9 @@ comments-off.php      comments closed everywhere ('comments' => false)
 js/spam-protection.js the captcha on the page
 languages/            site-guard.pot (text domain: site-guard)
 ```
+
+## License
+
+Site Guard licensed under [GNU General Public License v3](LICENSE).
+
+Developed by [Russ Teicheira](https://russteicheira.net).
