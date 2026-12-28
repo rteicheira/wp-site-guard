@@ -7,10 +7,13 @@
 
 Hardening and spam protection for a classic WordPress theme. Drop the folder into a theme, add two lines to `functions.php`, and it covers XML-RPC, pingbacks, usernames, security headers, and spam protection for every public form. No plugin, no settings to fill in before it works.
 
-> [!important]
-> **Minimum Requirements:** ![Static Badge](https://img.shields.io/badge/WordPress-v._6.2%2B-green) ![Static Badge](https://img.shields.io/badge/PHP-v._7.4-blue)
->
-> **Recommended Requirements:** ![Static Badge](https://img.shields.io/badge/WordPress-v._7.2%2B-green) ![Static Badge](https://img.shields.io/badge/PHP-v._8.3%2B-blue)
+![Preview Screenshot](assets/site-guard-screenshot.webp)
+
+## Requirements
+
+**Minimum Requirements:** ![Static Badge](https://img.shields.io/badge/WordPress-v._6.2%2B-green) ![Static Badge](https://img.shields.io/badge/PHP-v._7.4%2B-blue)
+
+**Recommended Requirements:** ![Static Badge](https://img.shields.io/badge/WordPress-v._7.2%2B-green) ![Static Badge](https://img.shields.io/badge/PHP-v._8.3%2B-blue)
 
 ## Install
 
@@ -148,6 +151,3 @@ comments-off.php      comments closed everywhere ('comments' => false)
 js/spam-protection.js the captcha on the page
 languages/            site-guard.pot (text domain: site-guard)
 ```
-
-## Preview
-![Preview Screenshot](assets/site-guard-screenshot.webp)
